@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상세 매출 내역</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">대시보드</a></li>
+            <li><a href="add_sales.html">신규 매출 입력</a></li>
+            <li><a href="sales_details.html">상세 매출 내역</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>상세 매출 내역</h1>
+        <div class="table-container">
+            <table id="sales-table">
+                <thead>
+                    <tr>
+                        <th>공급업체</th>
+                        <th>납품일</th>
+                        <th>결제 예정일</th>
+                        <th>카테고리</th>
+                        <th>제품명</th>
+                        <th>단가 (VAT 별도)</th>
+                        <th>수량 (kg)</th>
+                        <th>금액 (VAT 별도)</th>
+                        <th>금액 (VAT 포함)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 데이터는 JavaScript로 채워집니다. -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/sales_details.js"></script>
+</body>
+</html>

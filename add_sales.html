@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신규 매출 입력</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">대시보드</a></li>
+            <li><a href="add_sales.html">신규 매출 입력</a></li>
+            <li><a href="sales_details.html">상세 매출 내역</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>신규 매출 입력</h1>
+        <form id="add-sales-form">
+            <div class="form-group">
+                <label for="supplier">공급업체</label>
+                <input type="text" id="supplier" name="supplier" required>
+            </div>
+            <div class="form-group">
+                <label for="delivery_date">납품일</label>
+                <input type="date" id="delivery_date" name="delivery_date" required>
+            </div>
+            <div class="form-group">
+                <label for="scheduled_payment_date">결제 예정일</label>
+                <input type="date" id="scheduled_payment_date" name="scheduled_payment_date" required>
+            </div>
+            <div class="form-group">
+                <label for="category">카테고리</label>
+                <input type="text" id="category" name="category" value="식품" required>
+            </div>
+            <div class="form-group">
+                <label for="product">제품명</label>
+                <input type="text" id="product" name="product" required>
+            </div>
+            <div class="form-group">
+                <label for="unit_price_vat_excl">단가 (VAT 별도)</label>
+                <input type="number" id="unit_price_vat_excl" name="unit_price_vat_excl" required>
+            </div>
+            <div class="form-group">
+                <label for="quantity_kg">수량 (kg)</label>
+                <input type="number" id="quantity_kg" name="quantity_kg" required>
+            </div>
+            <button type="submit">저장</button>
+        </form>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/add_sales.js"></script>
+
+    <hr class="form-divider">
+
+    <div class="form-container">
+        <h1>신규 수주 입력</h1>
+        <form id="add-order-form">
+            <div class="form-group">
+                <label for="order-customer">고객사</label>
+                <input type="text" id="order-customer" name="order-customer" required>
+            </div>
+            <div class="form-group">
+                <label for="order-date">수주일</label>
+                <input type="date" id="order-date" name="order-date" required>
+            </div>
+            <div class="form-group">
+                <label for="order-product">제품명</label>
+                <input type="text" id="order-product" name="order-product" required>
+            </div>
+            <div class="form-group">
+                <label for="order-quantity">수량 (kg)</label>
+                <input type="number" id="order-quantity" name="order-quantity" required>
+            </div>
+            <div class="form-group">
+                <label for="order-delivery-date">예상 납품일</label>
+                <input type="date" id="order-delivery-date" name="order-delivery-date" required>
+            </div>
+            <div class="form-group">
+                <label for="order-amount">수주 금액 (VAT 별도)</label>
+                <input type="number" id="order-amount" name="order-amount" required>
+            </div>
+            <button type="submit">수주 등록</button>
+        </form>
+    </div>
+
+    <script src="js/add_order.js"></script>
+</body>
+</html>
